@@ -1,0 +1,33 @@
+{
+ "n": 6044,
+ "name": "Urban Sport Guide",
+ "function": "Guide to neighborhood sport groups",
+ "palette": "#118ab2",
+ "layout": "field",
+ "port": 60440,
+ "defaults": [
+  68.0,
+  17.0,
+  1.0,
+  9.0
+ ],
+ "result": [
+  51.0,
+  5.67,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (urban workouts)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"76\" cy=\"26\" r=\"10\" fill=\"none\" stroke=\"#118ab2\" stroke-width=\"6\"/><path d=\"M66 44 L46 62 L60 78 L48 100 M46 62 L28 70 M60 78 L84 84 L94 100 M66 44 L88 56\" fill=\"none\" stroke=\"#118ab2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+}
