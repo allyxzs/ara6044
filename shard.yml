@@ -1,0 +1,10 @@
+name: ara6044
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Urban Sport Guide — Guide to neighborhood sport groups (ARA 6044, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6044:
+    main: src/main.cr
